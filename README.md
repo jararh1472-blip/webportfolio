@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Jarar Haider Portfolio
 
-# Run and deploy your AI Studio app
+A professional, dark-themed web portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
-This contains everything you need to run your app locally.
+## Features
+- Modern dark aesthetic with red accents
+- Responsive design
+- Smooth scroll animations
+- Service cards and about section
 
-View your app in AI Studio: https://ai.studio/apps/e94f7459-47bf-4194-855a-e27a73f2fbe8
+## Deployment
 
-## Run Locally
+### GitHub Pages
+1. Export the project to a GitHub repository.
+2. Go to Repository Settings > Pages.
+3. Select the `gh-pages` branch (if you have a build script) or use a GitHub Action for Vite.
+   - *Note: The `base: './'` in `vite.config.ts` ensures assets load correctly.*
 
-**Prerequisites:**  Node.js
+### Netlify
+1. Connect your GitHub repository to Netlify.
+2. Set the build command to `npm run build`.
+3. Set the publish directory to `dist`.
+4. The included `netlify.toml` handles SPA routing.
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Local Development
+```bash
+npm install
+npm run dev
+```
